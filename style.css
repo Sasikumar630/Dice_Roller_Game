@@ -1,0 +1,31 @@
+#container{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+button{
+    font-size: 1rem;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    background-color: rgb(102, 220, 235);
+    color: rgb(7, 0, 4);
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(247, 104, 130);
+}
+button:active{
+    background-color:rgb(102, 220, 235) ;
+}
+input{
+    font-size: 1.5rem;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+}
+#diceImages img{
+    width: 150px;
+    margin-top: 30px;
+}
